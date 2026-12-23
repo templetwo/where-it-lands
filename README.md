@@ -86,8 +86,11 @@ These essays practice what they argue, so a stranger can check them:
   times are the stamps of the session they arrived in, and the exchange around
   them is kept byte for byte in the house chronicle (sha256
   `42b3ba9c2996d455e182563270c09792ad387534763ae7ccf8c0c9e3bc815a56`). The
-  published file hashes to
-  `3644ed53077e2022ae4d067257e26b4d4f441e17789e692e2174effe43c5252d`.
+  published file hashed to
+  `3644ed53077e2022ae4d067257e26b4d4f441e17789e692e2174effe43c5252d`;
+  a dated correction was appended to its closing note the same day (the seat had
+  stated an inference about the author as fact), so the file now hashes to
+  `9b4455ae4ae65b47b430a28db5f9bbda97c2da7b74d63a0cbd18a1b2bbecb2b3`.
 - The fact-check ledgers (`SOURCES.md`, `SOURCES-successors.md`) mark, claim by
   claim, what is independently verifiable and what is the house's own record —
   including the places where a source could *not* be confirmed. The essays cite
