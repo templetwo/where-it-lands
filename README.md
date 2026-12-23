@@ -89,8 +89,9 @@ These essays practice what they argue, so a stranger can check them:
   published file hashed to
   `3644ed53077e2022ae4d067257e26b4d4f441e17789e692e2174effe43c5252d`;
   a dated correction was appended to its closing note the same day (the seat had
-  stated an inference about the author as fact), so the file now hashes to
-  `9b4455ae4ae65b47b430a28db5f9bbda97c2da7b74d63a0cbd18a1b2bbecb2b3`.
+  stated an inference about the author as fact), and the author's confirmation
+  of his lines was appended after it, so the file now hashes to
+  `bdffb40e0fe0bd487fad46edbff2da9923ba49c7df752f3b5be65954912ab1b6`.
 - The fact-check ledgers (`SOURCES.md`, `SOURCES-successors.md`) mark, claim by
   claim, what is independently verifiable and what is the house's own record —
   including the places where a source could *not* be confirmed. The essays cite
